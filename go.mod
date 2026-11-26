@@ -1,9 +1,9 @@
 module github.com/exgamer/gosdk-websocket-core
 
-go 1.27.3
+go 1.27.4
 
 require (
-	github.com/exgamer/gosdk-core v1.3.0
+	github.com/exgamer/gosdk-core v1.3.1
 	github.com/gin-gonic/gin v1.12.0
 	github.com/gorilla/websocket v1.5.3
 )
